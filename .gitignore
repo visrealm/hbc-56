@@ -396,3 +396,6 @@ FodyWeavers.xsd
 # JetBrains Rider
 .idea/
 *.sln.iml
+
+# imgui ini files
+**/imgui.ini
