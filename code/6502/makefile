@@ -19,7 +19,8 @@ ACME=$(ROOT_PATH)../../build/bin/acme -I $(ROOT_PATH)lib -I $(ROOT_PATH)kernel
 
 LCD_MODEL?=12864
 
-RM = rm
+# Don't override built in RM
+#RM = rm
 #del /Q
 
 export LCD_MODEL
